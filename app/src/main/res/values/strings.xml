@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Solar Safai</string>
+    <string name="brand_name">Shivam Enterprises</string>
+    <string name="brand_phone">8092060777</string>
+    <string name="brand_phone_formatted">+91 80920 60777</string>
+    <string name="service_areas">Patna • Arwal • Ara • Aurangabad</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_contact">Contact</string>
+    <string name="hero_badge">SHIVAM ENTERPRISES</string>
+    <string name="hero_title">Sparkling Panels, Maximum Power</string>
+    <string name="hero_subtitle">Professional solar panel safai across Patna, Arwal, Ara &amp; Aurangabad. 1-click booking with UPI &amp; live location.</string>
+    <string name="plan_gold_name">Gold Safai</string>
+    <string name="plan_gold_price">₹599</string>
+    <string name="plan_gold_tag">BEST VALUE</string>
+    <string name="plan_gold_desc">Pure water rinse, soft microfiber brush wash &amp; frame wipe for up to 5 kW panels.</string>
+    <string name="plan_diamond_name">Diamond Safai</string>
+    <string name="plan_diamond_price">₹799</string>
+    <string name="plan_diamond_tag">DEEP SHINE</string>
+    <string name="plan_diamond_desc">RO water deep wash, bird-drop removal, junction check, anti-dust polish &amp; inspection.</string>
+    <string name="cta_one_click_book">1-Click Book Now</string>
+    <string name="cta_book_gold">Book Gold • ₹599</string>
+    <string name="cta_book_diamond">Book Diamond • ₹799</string>
+    <string name="cta_call_now">Call 8092060777</string>
+    <string name="cta_whatsapp">WhatsApp</string>
+    <string name="cta_send_location">Send My Location</string>
+    <string name="cta_pay_upi">Pay Online (UPI)</string>
+    <string name="cta_add_reminder">Set Reminder</string>
+    <string name="reminder_channel_name">Cleaning Reminders</string>
+    <string name="reminder_channel_desc">Alerts for your scheduled solar panel cleaning and recurring reminders.</string>
+</resources>

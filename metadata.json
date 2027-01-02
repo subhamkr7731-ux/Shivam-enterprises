@@ -1,0 +1,6 @@
+{
+  "name": "Solar Safai",
+  "description": "Book solar panel cleaning with Shivam Enterprises (8092060777) in Patna, Arwal, Ara & Aurangabad. Gold ₹599 & Diamond ₹799 plans, reminders, UPI payment & live location sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
